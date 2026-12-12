@@ -8,6 +8,7 @@ on:
 
 jobs:
   orchestrate:
-    uses: blinklabs-io/shared-actions/.github/workflows/reuseable-ci-docker-multiarch.yml@d90d0eef9c2d00ecac430e1b184ac2993ac768fb
+    uses: blinklabs-io/shared-actions/.github/workflows/reuseable-ci-docker-multiarch.yml@162af5a88ddc3d3e693556e2574cd8b06859bd74
     with:
+      check-dockerfile: true
       image-name: blinklabs-io/bluefin

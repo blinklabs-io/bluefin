@@ -14,7 +14,7 @@ permissions:
 
 jobs:
   orchestrate:
-    uses: blinklabs-io/shared-actions/.github/workflows/reuseable-go-ci.yml@7ebd68e55a53f960089bb1f648a023cec8b523bf
+    uses: blinklabs-io/shared-actions/.github/workflows/reuseable-go-ci.yml@main
     with:
       analysis-go-version: 1.26.x
       analysis-platform: ubuntu-26.04
